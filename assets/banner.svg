@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="470" viewBox="0 0 840 470" role="img" aria-label="Terminal de Jose Henrique, NovaDev27: projetos Fuji e Ponte; Python, TypeScript, Kotlin e React Native">
+<style>
+text{font:24px Consolas,'Cascadia Code',Menlo,'DejaVu Sans Mono',monospace}
+.t{animation:type .6s steps(16) both}
+.o{animation:show .01s linear both}
+.cur{animation:blink 1.1s steps(1) infinite}
+@keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="839" height="469" rx="10" fill="#0a0f0d" stroke="#26332d"/>
+<path d="M1 48H839" stroke="#26332d"/>
+<text x="36" y="32" style="font-size:18px" fill="#7d8b84">novadev27: ~</text>
+<text class="t" style="animation-delay:0.20s" x="36" y="110" xml:space="preserve"><tspan fill="#4ade80">~</tspan><tspan fill="#7d8b84"> $ </tspan><tspan fill="#f5b84b">whoami</tspan></text>
+<text class="o" style="animation-delay:0.95s" x="36" y="152" xml:space="preserve"><tspan fill="#e3ebe6" font-weight="700">Jose Henrique</tspan><tspan fill="#7d8b84">  @NovaDev27</tspan></text>
+<text class="t" style="animation-delay:1.35s" x="36" y="206" xml:space="preserve"><tspan fill="#4ade80">~</tspan><tspan fill="#7d8b84"> $ </tspan><tspan fill="#f5b84b">ls projetos/</tspan></text>
+<text class="o" style="animation-delay:2.10s" x="36" y="248" xml:space="preserve"><tspan fill="#4ade80" font-weight="700">fuji/ </tspan><tspan fill="#e3ebe6">  linguagem em português, com física</tspan></text>
+<text class="o" style="animation-delay:2.50s" x="36" y="290" xml:space="preserve"><tspan fill="#4ade80" font-weight="700">ponte/</tspan><tspan fill="#e3ebe6">  app de intercâmbio, na Google Play</tspan></text>
+<text class="t" style="animation-delay:2.90s" x="36" y="344" xml:space="preserve"><tspan fill="#4ade80">~</tspan><tspan fill="#7d8b84"> $ </tspan><tspan fill="#f5b84b">cat stack.txt</tspan></text>
+<text class="o" style="animation-delay:3.65s" x="36" y="386" xml:space="preserve"><tspan fill="#e3ebe6">Python  TypeScript  Kotlin  React Native</tspan></text>
+<g class="o" style="animation-delay:4.05s"><text x="36" y="440" xml:space="preserve"><tspan fill="#4ade80">~</tspan><tspan fill="#7d8b84"> $ </tspan></text><rect class="cur" x="94" y="419" width="14" height="27" fill="#4ade80"/></g>
+</svg>
